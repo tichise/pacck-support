@@ -85,7 +85,7 @@ button.tile:active { transform: scale(.97); }
 .tile.in svg { opacity: 1; }
 .case-foot { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; padding-top: 16px; font-size: .92rem; color: var(--sub); }
 .pill { min-height: 48px; padding: 8px 22px; border-radius: 99px; background: #fff; color: var(--ink); font-size: 1.02rem; font-weight: 700; }
-.pill[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.pill[aria-pressed="true"] { background: var(--action); color: #fff; }
 .done { padding: 20px 0 6px; text-align: center; font-size: clamp(1.5rem, 2.6vw, 2.1rem); font-weight: 900; line-height: 1.3; color: #c9360a; }
 
 /* アプリの画面 */

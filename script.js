@@ -62,7 +62,7 @@ const APP_STORE_URL = "";
     if (focused >= 0) box.children[focused]?.focus({ preventScroll: true });
     document.getElementById("left").textContent = left ? say(`あと${left}点`, `${left} left`) : say("全部入れた", "Packed");
     const only = document.getElementById("only");
-    only.textContent = shown ? say("すべての荷物", "All Items") : say(`残り${left}点`, `${left} left to pack`);
+    only.textContent = say(`残り${left}点`, `${left} left to pack`);
     only.setAttribute("aria-pressed", !!shown);
     document.getElementById("done").hidden = left > 0;
   }
