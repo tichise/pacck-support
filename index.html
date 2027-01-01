@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title data-ja="Pacck" data-en="Pacck">Pacck</title>
+    <meta name="description" content="スーツケースの入れ忘れをすぐに見つける、荷造りのチェックリスト。A packing checklist that helps you spot what you forgot.">
+    <meta property="og:title" content="Pacck">
+    <meta property="og:image" content="https://tichise.github.io/pacck-support/images/og.png?v=20270101-1">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#DC3D0A">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=20270101-1">
+    <link rel="icon" href="images/app-icon.png?v=20270101-1" type="image/png">
+    <link rel="apple-touch-icon" href="images/app-icon.png?v=20270101-1">
+    <script src="script.js?v=20270101-1"></script>
+</head>
+<body>
+
+<header class="bar">
+    <a href="#top" class="brand"><img src="images/app-icon.png?v=20270101-1" alt="" width="32" height="32">Pacck</a>
+    <nav>
+        <a href="#help"><span lang="ja">困ったとき</span><span lang="en">Help</span></a>
+        <div class="langs" role="group" aria-label="Language">
+            <button type="button" data-lang="ja">JA</button>
+            <button type="button" data-lang="en">EN</button>
+        </div>
+    </nav>
+</header>
+
+<main>
+<section class="hero" id="top">
+    <div class="hero-text">
+        <h1><span lang="ja">入れ忘れを、<br>すぐ見つける。</span><span lang="en">Spot what’s<br>left to pack.</span></h1>
+        <p><span lang="ja">スーツケースに入れたら、荷物を押すだけ。<br>残っている物が、すぐわかります。</span><span lang="en">Tap each item as it goes into your suitcase.<br>See what’s left right away.</span></p>
+        <a class="store"><span class="soon"><span lang="ja">App Storeで近日公開</span><span lang="en">Coming soon to the App Store</span></span><span class="live"><span lang="ja">App Storeでダウンロード</span><span lang="en">Download on the App Store</span></span></a>
+        <p class="kind"><span lang="ja">iPhone / iPadアプリ</span><span lang="en">iPhone and iPad app</span></p>
+    </div>
+    <div class="case" id="demo">
+        <div class="handle" aria-hidden="true"></div>
+        <div class="body">
+            <div class="case-head">
+                <span class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7V5.5A1.5 1.5 0 0 1 9.500 4h5A1.500 1.500 0 0 1 16 5.500V7M5.500 7h13A2.500 2.500 0 0 1 21 9.500v8a2.500 2.500 0 0 1-2.500 2.500h-13A2.500 2.500 0 0 1 3 17.500v-8A2.500 2.500 0 0 1 5.500 7ZM8 7v13M16 7v13"/></svg></span>
+                <b><span lang="ja">スーツケース</span><span lang="en">Suitcase</span></b>
+                <span class="left" id="left" aria-live="polite"></span>
+            </div>
+            <div class="tiles" id="tiles"></div>
+            <p class="done" id="done" hidden><span lang="ja">全部入れました</span><span lang="en">Everything’s Packed</span></p>
+            <div class="case-foot">
+                <button type="button" class="pill" id="only" aria-pressed="false"></button>
+                <span><span lang="ja">荷物を押して試せます</span><span lang="en">Tap the items to try it</span></span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="where" id="where">
+    <div class="lead">
+        <h2><span lang="ja">どこに入れたか、<br>見てわかる。</span><span lang="en">See where<br>everything is.</span></h2>
+        <p><span lang="ja">スーツケースやリュックを、色と絵で分けて並べます。バッグの中に、衣類ケースや洗面ポーチも作れます。</span><span lang="en">Suitcases and backpacks have their own color and icon. Inside a bag, you can add pouches for clothes or toiletries.</span></p>
+    </div>
+    <div class="screens">
+        <figure><img src="images/items.webp?v=20270101-1" alt="" width="720" height="1565" loading="lazy"><figcaption><span lang="ja">全部のバッグをひと目で</span><span lang="en">Every bag at a glance</span></figcaption></figure>
+        <figure><img src="images/bag.webp?v=20270101-1" alt="" width="720" height="1565" loading="lazy"><figcaption><span lang="ja">バッグの中を詳しく</span><span lang="en">Inside one bag</span></figcaption></figure>
+        <figure><img src="images/case.webp?v=20270101-1" alt="" width="720" height="1565" loading="lazy"><figcaption><span lang="ja">ケースの中も</span><span lang="en">And inside a pouch</span></figcaption></figure>
+    </div>
+</section>
+
+<section class="again" id="again">
+    <div class="again-text">
+        <h2><span lang="ja">次の旅行も、<br>押すだけ。</span><span lang="en">Ready for<br>the next trip.</span></h2>
+        <p><span lang="ja">帰ってきたら、1回のリセットで全部を「まだ」に戻せます。前に入れた日時は残ります。</span><span lang="en">When you’re home, one reset marks everything as not packed. The last time you packed each item is kept.</span></p>
+        <button type="button" class="reset" id="reset"></button>
+    </div>
+    <div class="tiles" id="again-tiles"></div>
+</section>
+
+<section class="facts">
+    <dl>
+        <div><dt><span lang="ja">紙や写真から、まとめて取り込む</span><span lang="en">Import from paper or photos</span></dt><dd><span lang="ja">紙のリスト、写真、コピーした文字から、荷物をまとめて追加できます。文字の読み取りは端末の中で行います。</span><span lang="en">Add many items at once from a paper list, a photo or copied text. Text is read on your device.</span></dd></div>
+        <div><dt><span lang="ja">番号のシールで見分ける</span><span lang="en">Match items by number</span></dt><dd><span lang="ja">荷物に番号が付きます。同じ番号のシールを貼れば、似た荷物も見分けられます。</span><span lang="en">Every item gets a number. Put a matching sticker on it to tell similar items apart.</span></dd></div>
+        <div><dt><span lang="ja">似た旅行には、コピー</span><span lang="en">Copy a list for a similar trip</span></dt><dd><span lang="ja">バッグと荷物をコピーして、新しい用途を作れます。チェックは付いていない状態から始まります。</span><span lang="en">Copy the bags and items into a new list. Everything starts out unpacked.</span></dd></div>
+        <div><dt><span lang="ja">iPhoneとiPadで同じリスト</span><span lang="en">One list on iPhone and iPad</span></dt><dd><span lang="ja">リストはiCloudで同期します。アカウントの登録も、広告もありません。</span><span lang="en">Lists sync with iCloud. No account to create, and no ads.</span></dd></div>
+    </dl>
+</section>
+
+<section class="help" id="help">
+    <h2><span lang="ja">困ったとき</span><span lang="en">Help</span></h2>
+    <div class="qa">
+        <details>
+            <summary><span lang="ja">チェックを付け間違えた</span><span lang="en">I marked the wrong item</span></summary>
+            <p><span lang="ja">もう一度押すと、チェックが外れます。入れた日時も、押す前に戻ります。</span><span lang="en">Tap it again to remove the mark. The packed date also goes back to what it was.</span></p>
+        </details>
+        <details>
+            <summary><span lang="ja">ほかの端末にリストが出てこない</span><span lang="en">My list doesn’t appear on my other device</span></summary>
+            <p><span lang="ja">両方の端末で、同じApple AccountのiCloudを使っているか確かめてください。同期の状態は、鉛筆のボタンで開く「用途を編集」のいちばん下に出ます。</span><span lang="en">Check that both devices use iCloud with the same Apple Account. The sync status is at the bottom of Edit List, which opens with the pencil button.</span></p>
+        </details>
+        <details>
+            <summary><span lang="ja">取り込むと、1行が1点になる</span><span lang="en">Imported lines aren’t split into items</span></summary>
+            <p><span lang="ja">文章を荷物に分けるには、Apple Intelligenceを使います。対応する端末では、iOSの「設定」でオンにしてください。使えない端末や言語では、1行を1点として並べます。</span><span lang="en">Splitting sentences into items uses Apple Intelligence. On supported devices, turn it on in Settings. On other devices or in other languages, each line becomes one item.</span></p>
+        </details>
+        <details>
+            <summary><span lang="ja">荷物の番号が変わった</span><span lang="en">An item’s number changed</span></summary>
+            <p><span lang="ja">番号が重なると、自動で付け直します。「シールの貼り替え」に出た荷物は、新しい番号のシールに貼り替えて「貼った」を押してください。</span><span lang="en">Duplicated numbers are replaced automatically. For items shown under Labels to Replace, put on a label with the new number and tap Replaced.</span></p>
+        </details>
+        <details>
+            <summary><span lang="ja">バッグを削除すると、荷物も消えますか</span><span lang="en">Does deleting a bag delete its items?</span></summary>
+            <p><span lang="ja">消えません。中の荷物は「バッグは未定」に残ります。用途を削除したときは、中の荷物も消えます。</span><span lang="en">No. Its items stay under No Bag Yet. Deleting a whole list does delete its items.</span></p>
+        </details>
+    </div>
+    <div class="contact">
+        <p><span lang="ja">見つからないときは、GitHubで聞いてください。書いた内容は誰でも見られるので、個人情報は載せないでください。</span><span lang="en">Can’t find it? Ask us on GitHub. Anything you post there is public, so please leave out personal information.</span></p>
+        <a class="button" href="https://github.com/tichise/pacck-support/issues/new?template=bug_report.md"><span lang="ja">バグを報告する</span><span lang="en">Report a bug</span></a>
+        <a class="button" href="https://github.com/tichise/pacck-support/issues/new?template=feature_request.md"><span lang="ja">機能を要望する</span><span lang="en">Request a feature</span></a>
+    </div>
+</section>
+
+<section class="get">
+    <img src="images/app-icon.png?v=20270101-1" alt="" width="112" height="112" loading="lazy">
+    <h2><span lang="ja">入れ忘れを、すぐ見つける。</span><span lang="en">Spot what’s left to pack.</span></h2>
+    <a class="store"><span class="soon"><span lang="ja">App Storeで近日公開</span><span lang="en">Coming soon to the App Store</span></span><span class="live"><span lang="ja">App Storeでダウンロード</span><span lang="en">Download on the App Store</span></span></a>
+</section>
+</main>
+
+<footer>
+    <span class="brand"><img src="images/app-icon.png?v=20270101-1" alt="" width="32" height="32" loading="lazy">Pacck</span>
+    <a href="privacy.html"><span lang="ja">プライバシーポリシー</span><span lang="en">Privacy Policy</span></a>
+</footer>
+
+</body>
+</html>
